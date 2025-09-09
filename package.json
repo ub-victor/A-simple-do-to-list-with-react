@@ -4,8 +4,8 @@
   "version": "0.0.0",
   "type": "module",
   "scripts": {
-    "dev": "vite --port 5000",
-    "build": "vite build",
+    "dev": "node init && vite --port 5000",
+    "build": "node init && vite build",
     "lint": "eslint .",
     "preview": "vite preview"
   },
